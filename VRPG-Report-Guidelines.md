@@ -7,7 +7,7 @@
 Head ingame and file a report via the command /report (i)
 Follow the instructions in the #report-user channel on the Discord server (ii)
 
-**### Important Notes**
+### Important Notes
 
 > Failure to use proper channels to make a report will result in an invalid report. It will be ignored.
 If there is no way for Discord Moderators to contact you or the accused (i.e. Discord/Twitter accounts are not linked to your site account or no additional contact information), the case will be dismissed automatically because they won't be able to investigate the situation.
