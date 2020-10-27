@@ -66,14 +66,14 @@ We may disable all or any links at any time without notice at our discretion.
 
 `All in-game content on this website is the intellectual property of Mojang.`
 
-As a result, we nor you may claim ownership over any lists you create on this website/our services. You may use the website/our services for your personal, non-commercial use only. You must not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the material on our website, except as follows:
+> As a result, we nor you may claim ownership over any lists you create on this website/our services. You may use the website/our services for your personal, non-commercial use only. You must not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the material on our website, except as follows:
 
 * Your computer may temporarily store copies of such materials in RAM incidental to your accessing and viewing those materials.
 * You may store files that are automatically cached by your Web browser for display enhancement purposes.
 * You may print or download one copy of a reasonable number of pages of the website for your own personal, non-commercial use and not for further reproduction, publication, or distribution.
 
 
-You must not:
+> You must not:
 
 * Modify copies of any materials from this website/our services.
 * Use any illustrations, photographs, video or audio sequences, or any graphics separately from the accompanying text.
