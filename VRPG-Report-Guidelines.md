@@ -15,7 +15,7 @@ If the reporter does not respond to the Discord moderator within 24 hours, the c
 Blocking a moderator during an ongoing report investigation will result in an automatic ban.
 Multiple violations may result in a ban from the Discord server and the site.
 Report Investigation Process
-
+>
 > Once a report has been made, a Discord Moderator will investigate the situation.
 * The moderator will contact the reporter who submitted the report to collect evidence of a violation
 * The moderator will then reach out to the the accused to defend themselves against the provided evidence
